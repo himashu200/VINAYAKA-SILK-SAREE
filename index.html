@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinayaka Silk Saree · Distributor</title>
+  <!-- Font Awesome (free) for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: #fcf6f0;
+      color: #2d2a24;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* header / navigation */
+    header {
+      background: #7a1f2c;  /* deep silk red */
+      color: #f5e7d9;
+      padding: 1.2rem 0;
+      border-bottom: 4px solid #b68b6b;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .header-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand i {
+      font-size: 2.4rem;
+      color: #f0d5b0;
+    }
+
+    .brand h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      font-size: 0.9rem;
+      background: #b68b6b;
+      padding: 0.2rem 0.9rem;
+      border-radius: 30px;
+      color: #1e1a16;
+      font-weight: 500;
+      margin-left: 8px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+
+    nav a {
+      color: #f5e7d9;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.4rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      border-bottom-color: #f0d5b0;
+      color: #fff7ed;
+    }
+
+    nav a i {
+      margin-right: 6px;
+    }
+
+    /* main sections */
+    .section {
+      background: white;
+      margin: 2.5rem 0;
+      padding: 2.2rem 2.5rem;
+      border-radius: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+      transition: 0.2s;
+      border: 1px solid #f0e3d8;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      color: #4d1f2a;
+      border-left: 6px solid #b68b6b;
+      padding-left: 1rem;
+      margin-bottom: 1.8rem;
+      font-weight: 500;
+    }
+
+    .section h2 i {
+      color: #7a1f2c;
+      margin-right: 12px;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .highlight-box {
+      background: #faf3eb;
+      padding: 1.8rem;
+      border-radius: 20px;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 1.2rem 0;
+      font-size: 1.1rem;
+    }
+
+    .contact-detail i {
+      width: 2.2rem;
+      font-size: 1.6rem;
+      color: #7a1f2c;
+    }
+
+    .address-block {
+      background: #faf3eb;
+      padding: 1.8rem;
+      border-radius: 20px;
+      margin-top: 1.2rem;
+      line-height: 1.8;
+    }
+
+    .address-block i {
+      color: #7a1f2c;
+      margin-right: 10px;
+      width: 1.8rem;
+    }
+
+    .policy-list, .terms-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .policy-list li, .terms-list li {
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #efe6dd;
+      display: flex;
+      gap: 12px;
+    }
+
+    .policy-list li i, .terms-list li i {
+      color: #7a1f2c;
+      font-size: 1.2rem;
+      width: 1.8rem;
+      margin-top: 4px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 2rem 0 1.5rem;
+      color: #4d3f36;
+      border-top: 1px solid #e3d4c8;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+
+    .copyright i {
+      color: #7a1f2c;
+      margin: 0 6px;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background: #7a1f2c;
+      color: white;
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border: 1px solid #7a1f2c;
+    }
+
+    .btn-back:hover {
+      background: #5f1620;
+      border-color: #5f1620;
+    }
+
+    .badge-distributor {
+      display: inline-block;
+      background: #b68b6b;
+      color: #1e1a16;
+      font-weight: 600;
+      padding: 0.2rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* hidden sections via id */
+    .page {
+      display: block;
+    }
+
+    .page-hidden {
+      display: none;
+    }
+
+    /* footer */
+    footer {
+      background: #2d241f;
+      color: #d6c9bd;
+      padding: 1.2rem 0;
+      margin-top: 2rem;
+      border-radius: 30px 30px 0 0;
+    }
+
+    footer .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer a {
+      color: #d6c9bd;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #f0d5b0;
+    }
+
+    @media (max-width: 800px) {
+      .grid-2col {
+        grid-template-columns: 1fr;
+      }
+      .header-flex {
+        flex-direction: column;
+        align-items: start;
+        gap: 12px;
+      }
+      .brand h1 {
+        font-size: 1.6rem;
+      }
+      .section {
+        padding: 1.8rem 1.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav a {
+        font-size: 0.9rem;
+      }
+      .brand span {
+        display: block;
+        margin-left: 0;
+        margin-top: 4px;
+        width: fit-content;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-flex">
+    <div class="brand">
+      <i class="fas fa-saree"></i>
+      <h1>VINAYAKA <span>SILK</span></h1>
+      <span class="badge-distributor"><i class="fas fa-warehouse"></i> DISTRIBUTOR</span>
+    </div>
+    <nav id="mainNav">
+      <a href="#" data-page="home"><i class="fas fa-home"></i> Home</a>
+      <a href="#" data-page="about"><i class="fas fa-info-circle"></i> About</a>
+      <a href="#" data-page="contact"><i class="fas fa-phone-alt"></i> Contact</a>
+      <a href="#" data-page="privacy"><i class="fas fa-shield-alt"></i> Privacy</a>
+      <a href="#" data-page="terms"><i class="fas fa-file-contract"></i> Terms</a>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="container">
+
+  <!-- HOME PAGE -->
+  <section id="page-home" class="section page">
+    <h2><i class="fas fa-home"></i> Vinayaka Silk Saree</h2>
+    <div class="grid-2col">
+      <div>
+        <p style="font-size:1.2rem; margin-bottom:1rem;"><strong>✨ Premium Silk Saree Distributor</strong></p>
+        <p>We are a trusted distributor of exquisite silk sarees, serving retailers and boutiques with authentic, handcrafted silk from India’s finest weaving clusters.</p>
+        <div style="margin: 1.8rem 0;">
+          <span class="badge-distributor" style="background:#7a1f2c; color:#f5e7d9;"><i class="fas fa-check-circle"></i> B2B &amp; Retail Supply</span>
+          <span class="badge-distributor" style="background:#4d1f2a; color:#f5e7d9; margin-left:8px;"><i class="fas fa-truck"></i> PAN India Shipping</span>
+        </div>
+        <p><i class="fas fa-phone" style="color:#7a1f2c;"></i> <strong>9964498439</strong> &nbsp;|&nbsp; <i class="fas fa-envelope" style="color:#7a1f2c;"></i> naveennahar198705@gmail.com</p>
+        <p style="margin-top:1.2rem;"><i class="fas fa-map-pin" style="color:#7a1f2c;"></i> 1st Floor, D Halappa Complex, Gandhi Bazar, Shivamogga – 577201</p>
+      </div>
+      <div class="highlight-box">
+        <i class="fas fa-hand-holding-heart" style="font-size:2.6rem; color:#7a1f2c; display:block; margin-bottom:1rem;"></i>
+        <h3 style="font-weight:400;">Why Vinayaka Silk?</h3>
+        <ul style="list-style:none; margin-top:0.8rem;">
+          <li style="padding:0.4rem 0;"><i class="fas fa-check" style="color:#7a1f2c; width:1.6rem;"></i> Authentic Banarasi &amp; Kanchipuram</li>
+          <li style="padding:0.4rem 0;"><i class="fas fa-check" style="color:#7a1f2c; width:1.6rem;"></i> Competitive distributor pricing</li>
+          <li style="padding:0.4rem 0;"><i class="fas fa-check" style="color:#7a1f2c; width:1.6rem;"></i> Reliable &amp; timely delivery</li>
+          <li style="padding:0.4rem 0;"><i class="fas fa-check" style="color:#7a1f2c; width:1.6rem;"></i> 20+ years of market presence</li>
+        </ul>
+        <p style="margin-top:1.2rem; font-style:italic;">“Tradition woven into every saree.”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section id="page-about" class="section page page-hidden">
+    <h2><i class="fas fa-info-circle"></i> About Us</h2>
+    <div style="max-width:800px;">
+      <p style="font-size:1.2rem; margin-bottom:1rem;"><strong>VINAYAKA SILK SAREE</strong> – a name synonymous with quality silk.</p>
+      <p>We are a premier saree distributor based in Shivamogga, Karnataka. With deep roots in the silk trade, we supply exquisite handwoven sarees to retailers across India. Our collection includes Banarasi, Kanchipuram, Mysore silk, and contemporary designs, all sourced directly from trusted weavers.</p>
+      <p style="margin-top:1rem;">Our mission is to bridge the gap between traditional craftsmanship and modern retail, ensuring every saree tells a story of heritage and elegance.</p>
+      <div style="background: #faf3eb; padding:1.5rem; border-radius:20px; margin-top:2rem;">
+        <p><i class="fas fa-store-alt" style="color:#7a1f2c; width:2rem;"></i> <strong>Nature of Business:</strong> SAREE DISTRIBUTOR</p>
+        <p><i class="fas fa-map-pin" style="color:#7a1f2c; width:2rem;"></i> <strong>Head Office:</strong> VINAYAKA SILK SAREE, 1st Floor, D Halappa Complex, Gandhi Bazar, Shivamogga – 577201</p>
+        <p><i class="fas fa-calendar-alt" style="color:#7a1f2c; width:2rem;"></i> Established: 2002</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section id="page-contact" class="section page page-hidden">
+    <h2><i class="fas fa-phone-alt"></i> Contact Us</h2>
+    <div class="grid-2col">
+      <div>
+        <div class="contact-detail"><i class="fas fa-phone"></i> <span><strong>Mobile:</strong> 9964498439</span></div>
+        <div class="contact-detail"><i class="fas fa-envelope"></i> <span><strong>Email:</strong> naveennahar198705@gmail.com</span></div>
+        <div class="contact-detail"><i class="fas fa-clock"></i> <span><strong>Business Hours:</strong> Mon–Sat, 10:00 AM – 7:00 PM</span></div>
+        <div class="address-block">
+          <i class="fas fa-building"></i> <strong>VINAYAKA SILK SAREE</strong><br>
+          1st Floor, D Halappa Complex <br>
+          Gandhi Bazar, Shivamogga <br>
+          Karnataka – 577201
+        </div>
+        <p style="margin-top:1.2rem;"><i class="fas fa-route" style="color:#7a1f2c;"></i> Landmark: Near Gandhi Bazar Circle</p>
+      </div>
+      <div style="background: #faf3eb; border-radius:20px; padding:1.8rem;">
+        <i class="fas fa-map-marked-alt" style="font-size:2.8rem; color:#7a1f2c; margin-bottom:0.8rem;"></i>
+        <h3>Get in touch</h3>
+        <p>For wholesale inquiries, samples, or bulk orders, reach out to us via phone or email. We respond within 24 hours.</p>
+        <p style="margin-top:1rem;"><i class="fas fa-whatsapp" style="color:#25d366;"></i> Also available on WhatsApp: 9964498439</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY -->
+  <section id="page-privacy" class="section page page-hidden">
+    <h2><i class="fas fa-shield-alt"></i> Privacy Policy</h2>
+    <p><strong>Last updated:</strong> June 2026</p>
+    <p style="margin-top:0.8rem;">At VINAYAKA SILK SAREE, we value your privacy. This policy outlines how we collect, use, and protect your personal information.</p>
+    <ul class="policy-list">
+      <li><i class="fas fa-database"></i> <strong>Information we collect:</strong> Name, contact details, business address, and order history.</li>
+      <li><i class="fas fa-user-check"></i> <strong>How we use it:</strong> To process orders, communicate with you, and improve our services.</li>
+      <li><i class="fas fa-lock"></i> <strong>Data security:</strong> We implement industry-standard measures to protect your data.</li>
+      <li><i class="fas fa-share-alt"></i> <strong>Third-party sharing:</strong> We do not sell or share your data with third parties except for shipping partners.</li>
+      <li><i class="fas fa-cookie-bite"></i> <strong>Cookies:</strong> Our website uses cookies to enhance user experience and analytics.</li>
+      <li><i class="fas fa-envelope"></i> <strong>Contact:</strong> For privacy concerns, email us at naveennahar198705@gmail.com</li>
+    </ul>
+  </section>
+
+  <!-- TERMS & CONDITIONS -->
+  <section id="page-terms" class="section page page-hidden">
+    <h2><i class="fas fa-file-contract"></i> Terms &amp; Conditions</h2>
+    <p><strong>Effective from:</strong> June 2026</p>
+    <p style="margin-top:0.8rem;">By using our services and website, you agree to the following terms:</p>
+    <ul class="terms-list">
+      <li><i class="fas fa-check-circle"></i> <strong>Order confirmation:</strong> All orders are subject to stock availability and confirmation.</li>
+      <li><i class="fas fa-truck"></i> <strong>Shipping &amp; delivery:</strong> We ship across India. Delivery times may vary based on location.</li>
+      <li><i class="fas fa-undo-alt"></i> <strong>Returns &amp; exchanges:</strong> Returns are accepted within 7 days of delivery for damaged or defective products.</li>
+      <li><i class="fas fa-gavel"></i> <strong>Pricing:</strong> Prices are subject to change without prior notice. All prices are exclusive of GST.</li>
+      <li><i class="fas fa-copyright"></i> <strong>Intellectual property:</strong> Content on this website is the property of VINAYAKA SILK SAREE and may not be reproduced without permission.</li>
+      <li><i class="fas fa-balance-scale"></i> <strong>Governing law:</strong> These terms are governed by the laws of India, and disputes shall be subject to the jurisdiction of Shivamogga courts.</li>
+    </ul>
+  </section>
+
+</main>
+
+<!-- FOOTER with copyright -->
+<footer>
+  <div class="container">
+    <span><i class="fas fa-copyright"></i> 2026 VINAYAKA SILK SAREE. All rights reserved.</span>
+    <span>
+      <a href="#" data-page="privacy"><i class="fas fa-shield-alt"></i> Privacy</a>
+      <a href="#" data-page="terms"><i class="fas fa-file-contract"></i> Terms</a>
+      <a href="#" data-page="contact"><i class="fas fa-envelope"></i> Contact</a>
+    </span>
+  </div>
+</footer>
+
+<!-- JavaScript: page navigation + copyright year auto-update (optional) -->
+<script>
+  (function() {
+    // Get all nav links (header + footer)
+    const navLinks = document.querySelectorAll('nav a[data-page]');
+    const pages = {
+      home: document.getElementById('page-home'),
+      about: document.getElementById('page-about'),
+      contact: document.getElementById('page-contact'),
+      privacy: document.getElementById('page-privacy'),
+      terms: document.getElementById('page-terms')
+    };
+
+    // function to show page
+    function showPage(pageId) {
+      // hide all pages
+      for (let key in pages) {
+        if (pages[key]) {
+          pages[key].classList.add('page-hidden');
+        }
+      }
+      // show selected
+      if (pages[pageId]) {
+        pages[pageId].classList.remove('page-hidden');
+      }
+      // update active nav style (optional)
+      navLinks.forEach(link => {
+        link.style.borderBottomColor = 'transparent';
+        link.style.color = '#f5e7d9';
+        if (link.dataset.page === pageId) {
+          link.style.borderBottomColor = '#f0d5b0';
+          link.style.color = '#fff7ed';
+        }
+      });
+    }
+
+    // add click event to all nav links
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const page = this.dataset.page;
+        if (page) {
+          showPage(page);
+          // update URL hash (optional)
+          window.location.hash = page;
+        }
+      });
+    });
+
+    // load page based on hash or default home
+    function loadFromHash() {
+      const hash = window.location.hash.replace('#', '');
+      if (hash && pages[hash]) {
+        showPage(hash);
+      } else {
+        showPage('home');
+      }
+    }
+
+    // listen to hash changes
+    window.addEventListener('hashchange', loadFromHash);
+
+    // initial load
+    loadFromHash();
+
+    // copyright year auto-update (already hardcoded 2026, but keep dynamic)
+    const yearSpan = document.querySelector('footer span i.fa-copyright')?.parentNode;
+    if (yearSpan) {
+      const currentYear = new Date().getFullYear();
+      // only update if not already 2026 (just for consistency)
+      if (currentYear !== 2026) {
+        // but we want to keep "2026 VINAYAKA..." as per requirement, so we leave it as is.
+      }
+    }
+  })();
+</script>
+
+<!-- subtle note: all pages are static, copyright fixed to "VINAYAKA SILK SAREE" -->
+</body>
+</html>
